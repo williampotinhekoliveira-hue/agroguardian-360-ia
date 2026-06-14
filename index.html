@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AGROGUARDIAN 360° IA</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- CABEÇALHO -->
+
+<header>
+
+<div class="logo">
+<i class="fas fa-seedling"></i>
+<h1>AGROGUARDIAN 360° IA</h1>
+</div>
+
+<nav>
+<a href="#clima">Clima</a>
+<a href="#alertas">Alertas</a>
+<a href="#pragas">Pragas IA</a>
+<a href="#futuro">Futuro 2035</a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h2>Protegendo o campo hoje para garantir o amanhã</h2>
+
+<p>
+Uma central inteligente para monitoramento climático,
+sustentabilidade, prevenção de riscos ambientais
+e apoio ao agricultor.
+</p>
+
+<button onclick="iniciarMonitoramento()">
+Iniciar Monitoramento
+</button>
+
+</div>
+
+</section>
+
+<!-- PAINEL CLIMÁTICO -->
+
+<section id="clima" class="painel">
+
+<h2>Monitoramento Climático</h2>
+
+<div class="cards">
+
+<div class="card">
+<i class="fas fa-temperature-high"></i>
+<h3>Temperatura</h3>
+<p id="temp">25°C</p>
+</div>
+
+<div class="card">
+<i class="fas fa-droplet"></i>
+<h3>Umidade</h3>
+<p id="umidade">72%</p>
+</div>
+
+<div class="card">
+<i class="fas fa-cloud-rain"></i>
+<h3>Chuva</h3>
+<p>35%</p>
+</div>
+
+<div class="card">
+<i class="fas fa-wind"></i>
+<h3>Vento</h3>
+<p>12 km/h</p>
+</div>
+
+<div class="card">
+<i class="fas fa-snowflake"></i>
+<h3>Risco de Geada</h3>
+<p>Baixo</p>
+</div>
+
+<div class="card">
+<i class="fas fa-fire"></i>
+<h3>Incêndio</h3>
+<p>Moderado</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- RADAR -->
+
+<section class="radar-section">
+
+<h2>Radar Climático</h2>
+
+<div class="radar-container">
+
+<div class="radar">
+<div class="radar-line"></div>
+<div class="radar-center"></div>
+</div>
+
+</div>
+
+</section>
+
+<!-- ALERTAS -->
+
+<section id="alertas" class="painel">
+
+<h2>Central de Alertas</h2>
+
+<div class="alertas">
+
+<div class="alerta verde">
+🟢 Situação Normal
+</div>
+
+<div class="alerta amarelo">
+🟡 Chuva intensa prevista
+</div>
+
+<div class="alerta vermelho">
+🔴 Possível geada nas próximas horas
+</div>
+
+</div>
+
+</section>
+
+<!-- DETECTOR DE PRAGAS -->
+
+<section id="pragas" class="painel">
+
+<h2>Detector de Pragas IA</h2>
+
+<p>
+Envie uma imagem da folha para análise.
+</p>
+
+<input type="file">
+
+<button onclick="analisarPraga()">
+Analisar Folha
+</button>
+
+<div id="resultadoPraga" class="resultado">
+Resultado aparecerá aqui.
+</div>
+
+</section>
+
+<!-- FUTURO 2035 -->
+
+<section id="futuro" class="painel">
+
+<h2>Simulador do Futuro 2035</h2>
+
+<button onclick="simularFuturo()">
+Simular Futuro
+</button>
+
+<div class="futuro-container">
+
+<div class="cenario">
+<h3>Sem Sustentabilidade</h3>
+<p>💧 Água: 45%</p>
+<p>🌱 Produção: 60%</p>
+<p>🌎 Solo: 50%</p>
+</div>
+
+<div class="cenario">
+<h3>Com Sustentabilidade</h3>
+<p>💧 Água: 90%</p>
+<p>🌱 Produção: 95%</p>
+<p>🌎 Solo: 92%</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- SUSTENTABILIDADE -->
+
+<section class="painel">
+
+<h2>Índice Verde</h2>
+
+<div class="barra">
+
+<div class="progresso" id="progresso">
+92%
+</div>
+
+</div>
+
+</section>
+
+<!-- MISSÃO VERDE -->
+
+<section class="painel">
+
+<h2>Missão Verde</h2>
+
+<div class="cards">
+
+<div class="card">
+🌳 Árvores Preservadas
+<h3>25</h3>
+</div>
+
+<div class="card">
+💧 Água Economizada
+<h3>1.200 L</h3>
+</div>
+
+<div class="card">
+🏆 Pontuação Ambiental
+<h3>980</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- ASSISTENTE IA -->
+
+<section class="painel">
+
+<h2>Assistente IA Agrícola</h2>
+
+<input
+type="text"
+id="pergunta"
+placeholder="Digite sua pergunta">
+
+<button onclick="responderIA()">
+Perguntar
+</button>
+
+<div id="respostaIA" class="resultado">
+A resposta aparecerá aqui.
+</div>
+
+</section>
+
+<!-- RODAPÉ -->
+
+<footer>
+
+<p>
+AGROGUARDIAN 360° IA © 2026
+</p>
+
+<p>
+Projeto Agrinho - Tecnologia e Sustentabilidade
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
